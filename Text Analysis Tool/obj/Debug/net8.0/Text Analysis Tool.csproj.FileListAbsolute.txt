@@ -1,0 +1,15 @@
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\bin\Debug\net8.0\Text Analysis Tool.exe
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\bin\Debug\net8.0\Text Analysis Tool.deps.json
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\bin\Debug\net8.0\Text Analysis Tool.runtimeconfig.json
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\bin\Debug\net8.0\Text Analysis Tool.dll
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\bin\Debug\net8.0\Text Analysis Tool.pdb
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\Text Analysis Tool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\Text Analysis Tool.AssemblyInfoInputs.cache
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\Text Analysis Tool.AssemblyInfo.cs
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\Text Analysis Tool.csproj.CoreCompileInputs.cache
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\Text Analysis Tool.dll
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\refint\Text Analysis Tool.dll
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\Text Analysis Tool.pdb
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\Text Analysis Tool.genruntimeconfig.cache
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\obj\Debug\net8.0\ref\Text Analysis Tool.dll
+C:\Users\AYO\source\repos\Text Analysis Tool\Text Analysis Tool\bin\Debug\net8.0\sherlockHolmes.txt
